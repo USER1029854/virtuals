@@ -1,0 +1,152 @@
+{
+  "ethereum": {
+    "endpoint": {
+      "chain": 1,
+      "address": "0x1a44076050125825900e736c501f859c50fE728c",
+      "isContract": true,
+      "codeSize": 24005,
+      "name": "EndpointV2",
+      "verified": true,
+      "proxy": "0",
+      "implementation": null,
+      "compiler": "v0.8.22+commit.4fc1097e"
+    },
+    "sendUln302": {
+      "chain": 1,
+      "address": "0xbB2Ea70C9E858123480642Cf96acbcCE1372dCe1",
+      "isContract": true,
+      "codeSize": 22995,
+      "name": "SendUln302",
+      "verified": true,
+      "proxy": "0",
+      "implementation": null,
+      "compiler": "v0.8.22+commit.4fc1097e"
+    },
+    "receiveUln302": {
+      "chain": 1,
+      "address": "0xc02Ab410f0734EFa3F14628780e6e695156024C2",
+      "isContract": true,
+      "codeSize": 11010,
+      "name": "ReceiveUln302",
+      "verified": true,
+      "proxy": "0",
+      "implementation": null,
+      "compiler": "v0.8.22+commit.4fc1097e"
+    },
+    "executor": {
+      "chain": 1,
+      "address": "0x173272739Bd7Aa6e4e214714048a9fE699453059",
+      "isContract": true,
+      "codeSize": 2304,
+      "name": null,
+      "verified": false,
+      "implementation": null,
+      "compiler": null
+    },
+    "dvn1_lzlabs": {
+      "chain": 1,
+      "address": "0x589dEDbD617e0CBcB916A9223F4d1300c294236b",
+      "isContract": true,
+      "codeSize": 17973,
+      "name": null,
+      "verified": false,
+      "implementation": null,
+      "compiler": null
+    },
+    "dvn2": {
+      "chain": 1,
+      "address": "0xD56e4eAb23cb81f43168F9F45211Eb027b9aC7cc",
+      "isContract": true,
+      "codeSize": 17173,
+      "name": null,
+      "verified": false,
+      "implementation": null,
+      "compiler": null
+    },
+    "blockedLibrary": {
+      "chain": 1,
+      "address": "0x1ccBf0db9C192d969de57E25B3fF09A25bb1D862",
+      "isContract": true,
+      "codeSize": 623,
+      "name": "BlockedMessageLib",
+      "verified": true,
+      "proxy": "0",
+      "implementation": null,
+      "compiler": "v0.8.22+commit.4fc1097e"
+    },
+    "eth_owner_delegate": {
+      "chain": 1,
+      "address": "0x1B24eea1585375ab78efA5baAF4111B83bdCae2c",
+      "isContract": true,
+      "codeSize": 171,
+      "name": "SafeProxy",
+      "verified": true,
+      "proxy": "1",
+      "implementation": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+      "compiler": "v0.7.6+commit.7338295f"
+    },
+    "eth_multisig_ctorOwner": {
+      "chain": 1,
+      "address": "0x7a37945bF6c4a3A9454c4c808080Ba6063304590",
+      "isContract": false,
+      "codeSize": 0
+    }
+  },
+  "bsc": {
+    "bsc_owner": {
+      "chain": 56,
+      "address": "0xd18d0d81b640ec77dAda51eA2178659e835caaa5",
+      "isContract": true,
+      "codeSize": 171,
+      "name": "SafeProxy",
+      "verified": true,
+      "proxy": "1",
+      "implementation": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+      "compiler": "v0.7.6+commit.7338295f"
+    },
+    "bsc_multisig": {
+      "chain": 56,
+      "address": "0xFA990268D84EC8C4ee792B15E607C872168482Fb",
+      "isContract": true,
+      "codeSize": 171,
+      "name": null,
+      "verified": false,
+      "implementation": null,
+      "compiler": null
+    }
+  },
+  "bsc_routing": {
+    "delegate": "0xd18d0d81b640ec77dAda51eA2178659e835caaa5",
+    "eid": "30102",
+    "sendLib": "0x9F8C645f2D0b2159767Bd6E0839DE4BE49e823DE",
+    "isDefaultSend": false,
+    "recvLib": "0xB217266c3A98C8B2709Ee26836C98cf12f6cCEC1",
+    "recvIsDefault": false
+  },
+  "bsc_sendUln": {
+    "confirmations": "64",
+    "requiredDVNCount": "2",
+    "optionalDVNCount": "0",
+    "optionalThreshold": "0",
+    "requiredDVNs": [
+      "0xD56e4eAb23cb81f43168F9F45211Eb027b9aC7cc",
+      "0xfD6865c841c2d64565562fCc7e05e619A30615f0"
+    ],
+    "optionalDVNs": []
+  },
+  "bsc_executor": {
+    "maxMessageSize": "10000",
+    "executor": "0x3ebD570ed38B1b3b4BC886999fcF507e9D584859"
+  },
+  "bsc_recvUln": {
+    "confirmations": "15",
+    "requiredDVNCount": "2",
+    "optionalDVNCount": "0",
+    "optionalThreshold": "0",
+    "requiredDVNs": [
+      "0xD56e4eAb23cb81f43168F9F45211Eb027b9aC7cc",
+      "0xfD6865c841c2d64565562fCc7e05e619A30615f0"
+    ],
+    "optionalDVNs": []
+  }
+}

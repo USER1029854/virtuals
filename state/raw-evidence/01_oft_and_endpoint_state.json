@@ -1,0 +1,137 @@
+{
+  "ofts": {
+    "ethereum": {
+      "chain": 1,
+      "label": "ethereum",
+      "name": "Pieverse Token",
+      "symbol": "PIEVERSE",
+      "decimals": "18",
+      "totalSupply": "909275617078099000000000000",
+      "MAX_SUPPLY": "1000000000000000000000000000",
+      "supplyAllChains": "999434906788568000000000000",
+      "owner": "0x1B24eea1585375ab78efA5baAF4111B83bdCae2c",
+      "multisig": "0x7a37945bF6c4a3A9454c4c808080Ba6063304590",
+      "transferAllowedTime": "1763118000",
+      "ETA": "0",
+      "areTransfersAllowed": true,
+      "endpoint": "0x1a44076050125825900e736c501f859c50fE728c",
+      "decimalConversionRate": "1000000000000",
+      "sharedDecimals": "6",
+      "msgInspector": "0x0000000000000000000000000000000000000000",
+      "peers": {
+        "ethereum(30101)": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "bsc(30102)": "0x0000000000000000000000000e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
+        "base(30184)": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "arbitrum(30110)": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "optimism(30111)": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "polygon(30109)": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "isMinter": {
+        "0x7a37945bf6c4a3a9454c4c808080ba6063304590": false,
+        "0x1B24eea1585375ab78efA5baAF4111B83bdCae2c": false,
+        "0x7a37945bF6c4a3A9454c4c808080Ba6063304590": false,
+        "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9": false
+      },
+      "isWhitelisted": {
+        "0x7a37945bf6c4a3a9454c4c808080ba6063304590": true,
+        "0x1B24eea1585375ab78efA5baAF4111B83bdCae2c": false,
+        "0x7a37945bF6c4a3A9454c4c808080Ba6063304590": true,
+        "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9": false
+      }
+    },
+    "bsc": {
+      "chain": 56,
+      "label": "bsc",
+      "name": "Pieverse Token",
+      "symbol": "PIEVERSE",
+      "decimals": "18",
+      "totalSupply": "90724382921901000000000000",
+      "MAX_SUPPLY": "1000000000000000000000000000",
+      "supplyAllChains": "990165658941985000000000000",
+      "owner": "0xd18d0d81b640ec77dAda51eA2178659e835caaa5",
+      "multisig": "0xFA990268D84EC8C4ee792B15E607C872168482Fb",
+      "transferAllowedTime": "1763118000",
+      "ETA": "0",
+      "areTransfersAllowed": true,
+      "endpoint": "0x1a44076050125825900e736c501f859c50fE728c",
+      "decimalConversionRate": "1000000000000",
+      "sharedDecimals": "6",
+      "msgInspector": "0x0000000000000000000000000000000000000000",
+      "peers": {
+        "ethereum(30101)": "0x0000000000000000000000000e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
+        "bsc(30102)": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "base(30184)": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "arbitrum(30110)": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "optimism(30111)": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "polygon(30109)": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "isMinter": {
+        "0x7a37945bf6c4a3a9454c4c808080ba6063304590": false,
+        "0xd18d0d81b640ec77dAda51eA2178659e835caaa5": false,
+        "0xFA990268D84EC8C4ee792B15E607C872168482Fb": false,
+        "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9": false
+      },
+      "isWhitelisted": {
+        "0x7a37945bf6c4a3a9454c4c808080ba6063304590": true,
+        "0xd18d0d81b640ec77dAda51eA2178659e835caaa5": false,
+        "0xFA990268D84EC8C4ee792B15E607C872168482Fb": false,
+        "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9": false
+      }
+    }
+  },
+  "endpoints": {
+    "ethereum": {
+      "chain": 1,
+      "endpoint": "0x1a44076050125825900e736c501f859c50fE728c",
+      "eid": "30101",
+      "delegate": "0x1B24eea1585375ab78efA5baAF4111B83bdCae2c",
+      "lzToken": "0x0000000000000000000000000000000000000000",
+      "nativeToken": "0x0000000000000000000000000000000000000000",
+      "blockedLibrary": "0x1ccBf0db9C192d969de57E25B3fF09A25bb1D862",
+      "routing": {
+        "bsc(30102)": {
+          "sendLibrary": "0xbB2Ea70C9E858123480642Cf96acbcCE1372dCe1",
+          "isDefaultSendLibrary": false,
+          "receiveLibrary": "0xc02Ab410f0734EFa3F14628780e6e695156024C2",
+          "receiveIsDefault": false,
+          "defaultSendLibrary": "0xbB2Ea70C9E858123480642Cf96acbcCE1372dCe1",
+          "defaultReceiveLibrary": "0xc02Ab410f0734EFa3F14628780e6e695156024C2"
+        },
+        "base(30184)": {
+          "sendLibrary": "0xbB2Ea70C9E858123480642Cf96acbcCE1372dCe1",
+          "isDefaultSendLibrary": true,
+          "receiveLibrary": "0xc02Ab410f0734EFa3F14628780e6e695156024C2",
+          "receiveIsDefault": true,
+          "defaultSendLibrary": "0xbB2Ea70C9E858123480642Cf96acbcCE1372dCe1",
+          "defaultReceiveLibrary": "0xc02Ab410f0734EFa3F14628780e6e695156024C2"
+        }
+      }
+    }
+  },
+  "ulnConfigs": {
+    "send->bsc(30102)": {
+      "lib": "0xbB2Ea70C9E858123480642Cf96acbcCE1372dCe1",
+      "remoteEid": 30102,
+      "label": "sendLib bsc(30102)",
+      "ulnError": "Cannot read properties of undefined (reading 'toString')"
+    },
+    "recv<-bsc(30102)": {
+      "lib": "0xc02Ab410f0734EFa3F14628780e6e695156024C2",
+      "remoteEid": 30102,
+      "label": "recvLib bsc(30102)",
+      "ulnError": "Cannot read properties of undefined (reading 'toString')"
+    },
+    "send->base(30184)": {
+      "lib": "0xbB2Ea70C9E858123480642Cf96acbcCE1372dCe1",
+      "remoteEid": 30184,
+      "label": "sendLib base(30184)",
+      "ulnError": "Cannot read properties of undefined (reading 'toString')"
+    },
+    "recv<-base(30184)": {
+      "lib": "0xc02Ab410f0734EFa3F14628780e6e695156024C2",
+      "remoteEid": 30184,
+      "label": "recvLib base(30184)",
+      "ulnError": "Cannot read properties of undefined (reading 'toString')"
+    }
+  }
+}

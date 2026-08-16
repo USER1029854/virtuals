@@ -1,0 +1,42 @@
+{
+  "LayerZeroLabs-DVN (ethereum)": {
+    "address": "0x589dEDbD617e0CBcB916A9223F4d1300c294236b",
+    "chain": 1,
+    "quorum": "2",
+    "signerSize": "3",
+    "vid": "101",
+    "signersLogError": "Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode",
+    "adminLogError": "Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode",
+    "sim_execute_unprivileged": "REVERT 0x"
+  },
+  "Google-VerifierNetwork (ethereum)": {
+    "address": "0xD56e4eAb23cb81f43168F9F45211Eb027b9aC7cc",
+    "chain": 1,
+    "quorum": "2",
+    "signerSize": "3",
+    "vid": "101",
+    "signersLogError": "Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode",
+    "adminLogError": "Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode",
+    "sim_execute_unprivileged": "REVERT 0x"
+  },
+  "LayerZeroLabs-DVN (bsc)": {
+    "address": "0xfD6865c841c2d64565562fCc7e05e619A30615f0",
+    "chain": 56,
+    "quorum": "2",
+    "signerSize": "3",
+    "vid": "102",
+    "signersLogError": "Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode",
+    "adminLogError": "Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode",
+    "sim_execute_unprivileged": "REVERT execution reverted"
+  },
+  "Google-VerifierNetwork (bsc)": {
+    "address": "0xD56e4eAb23cb81f43168F9F45211Eb027b9aC7cc",
+    "chain": 56,
+    "quorum": "2",
+    "signerSize": "3",
+    "vid": "102",
+    "signersLogError": "Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode",
+    "adminLogError": "Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode",
+    "sim_execute_unprivileged": "REVERT execution reverted"
+  }
+}

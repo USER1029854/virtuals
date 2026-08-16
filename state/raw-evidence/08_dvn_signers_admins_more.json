@@ -1,0 +1,39 @@
+{
+  "Google-VN-eth": {
+    "address": "0xD56e4eAb23cb81f43168F9F45211Eb027b9aC7cc",
+    "chain": 1,
+    "activeSigners": [],
+    "adminCount": 3,
+    "admins": [
+      "0x5EE2B0fd8d964cB50e787DB4fF176D7bbb0fD180",
+      "0x5b1DaD86c9c4aE282BBAbbE89C5f6231C065c236",
+      "0x21C3de23d98Caddc406E3d31b25e807aDDF33633"
+    ]
+  },
+  "LZLabs-DVN-bsc": {
+    "address": "0xfD6865c841c2d64565562fCc7e05e619A30615f0",
+    "chain": 56,
+    "activeSigners": {
+      "error": "NOTOK"
+    },
+    "adminCount": {
+      "error": "NOTOK"
+    },
+    "admins": {
+      "error": "NOTOK"
+    }
+  },
+  "Google-VN-bsc": {
+    "address": "0xD56e4eAb23cb81f43168F9F45211Eb027b9aC7cc",
+    "chain": 56,
+    "activeSigners": {
+      "error": "NOTOK"
+    },
+    "adminCount": {
+      "error": "NOTOK"
+    },
+    "admins": {
+      "error": "NOTOK"
+    }
+  }
+}

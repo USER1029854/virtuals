@@ -1,0 +1,87 @@
+{
+  "eth_owner_safe": {
+    "address": "0x1B24eea1585375ab78efA5baAF4111B83bdCae2c",
+    "masterCopy": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+    "owners": [
+      "0x7a37945bF6c4a3A9454c4c808080Ba6063304590",
+      "0x48b87B0da8d15b28169728C9B888aE2641C2f1e9",
+      "0x07720CF13045b1DeF2Ab68f5CC2f8534bf433F61"
+    ],
+    "threshold": "2",
+    "nonce": "4",
+    "version": "1.4.1"
+  },
+  "bsc_owner_safe": {
+    "address": "0xd18d0d81b640ec77dAda51eA2178659e835caaa5",
+    "masterCopy": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+    "owners": [
+      "0x7a37945bF6c4a3A9454c4c808080Ba6063304590",
+      "0x07720CF13045b1DeF2Ab68f5CC2f8534bf433F61",
+      "0x48b87B0da8d15b28169728C9B888aE2641C2f1e9"
+    ],
+    "threshold": "2",
+    "nonce": "6",
+    "version": "1.4.1"
+  },
+  "bsc_multisig_safe": {
+    "address": "0xFA990268D84EC8C4ee792B15E607C872168482Fb",
+    "masterCopy": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+    "owners": [
+      "0x7a37945bF6c4a3A9454c4c808080Ba6063304590",
+      "0x9C99003D77715A0d96419fD683546f6c2Ce6215f",
+      "0x677082d633D65B12f69384a28B6F793d3baE4a1C",
+      "0x5F1B567E94f12D16A7997d9bd548b636A07C02d1",
+      "0x07720CF13045b1DeF2Ab68f5CC2f8534bf433F61",
+      "0x48b87B0da8d15b28169728C9B888aE2641C2f1e9"
+    ],
+    "threshold": "4",
+    "nonce": "6",
+    "version": "1.4.1"
+  },
+  "eth_executor": {
+    "address": "0x173272739Bd7Aa6e4e214714048a9fE699453059",
+    "eip1967impl": "0xfe9ab78ed4f9f3dbb168d9f5e5213d78605c9805",
+    "owner": "ERR:{\"code\":3,\"message\":\"execution reverted\",\"data\":\"0"
+  },
+  "bsc_executor": {
+    "address": "0x3ebD570ed38B1b3b4BC886999fcF507e9D584859",
+    "eip1967impl": "0x43c672dc0dd3c9f7a841a2712ec8d4a9c22ddda2",
+    "owner": "ERR:{\"code\":3,\"message\":\"execution reverted\"}"
+  },
+  "eth_dvn1": {
+    "address": "0x589dEDbD617e0CBcB916A9223F4d1300c294236b",
+    "eip1967impl": "0x0000000000000000000000000000000000000000",
+    "quorum": "2",
+    "ADMIN_ROLE": false,
+    "DEFAULT_ADMIN_ROLE_ownerSelf": false,
+    "priceFeed": "0xC03f31fD86a9077785b7bCf6598Ce3598Fa91113",
+    "worker_defaultMultiplierBps": "12200"
+  },
+  "eth_dvn2": {
+    "address": "0xD56e4eAb23cb81f43168F9F45211Eb027b9aC7cc",
+    "eip1967impl": "0x0000000000000000000000000000000000000000",
+    "quorum": "2",
+    "ADMIN_ROLE": false,
+    "DEFAULT_ADMIN_ROLE_ownerSelf": false,
+    "priceFeed": "0xC03f31fD86a9077785b7bCf6598Ce3598Fa91113",
+    "worker_defaultMultiplierBps": "12100"
+  },
+  "bsc_dvn_common": {
+    "address": "0xD56e4eAb23cb81f43168F9F45211Eb027b9aC7cc",
+    "eip1967impl": "0x0000000000000000000000000000000000000000",
+    "quorum": "2",
+    "ADMIN_ROLE": false,
+    "DEFAULT_ADMIN_ROLE_ownerSelf": false,
+    "priceFeed": "0x7A50b180265eb5347Ce7b92224F0B0Cd6cE0493b",
+    "worker_defaultMultiplierBps": "12100"
+  },
+  "bsc_dvn_lzlabs": {
+    "address": "0xfD6865c841c2d64565562fCc7e05e619A30615f0",
+    "eip1967impl": "0x0000000000000000000000000000000000000000",
+    "quorum": "2",
+    "ADMIN_ROLE": false,
+    "DEFAULT_ADMIN_ROLE_ownerSelf": false,
+    "priceFeed": "0x7A50b180265eb5347Ce7b92224F0B0Cd6cE0493b",
+    "worker_defaultMultiplierBps": "12200"
+  }
+}

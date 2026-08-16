@@ -1,0 +1,15 @@
+{
+  "ContractName": "SafeProxy",
+  "CompilerVersion": "v0.7.6+commit.7338295f",
+  "OptimizationUsed": "0",
+  "Runs": "200",
+  "EVMVersion": "Default",
+  "LicenseType": "",
+  "Proxy": "1",
+  "Implementation": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+  "ConstructorArguments": "",
+  "_fetchedFromChain": 1,
+  "_address": "0x1B24eea1585375ab78efA5baAF4111B83bdCae2c",
+  "_sourceSha256": "2fbab2b09bfb6612368e788ea77559da9c5780f2626c84235b1942ebadfa3de1",
+  "_fileCount": 1
+}

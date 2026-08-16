@@ -1,0 +1,15 @@
+{
+  "ContractName": "ReceiveUln302",
+  "CompilerVersion": "v0.8.22+commit.4fc1097e",
+  "OptimizationUsed": "1",
+  "Runs": "20000",
+  "EVMVersion": "paris",
+  "LicenseType": "",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "0000000000000000000000001a44076050125825900e736c501f859c50fe728c",
+  "_fetchedFromChain": 1,
+  "_address": "0xc02Ab410f0734EFa3F14628780e6e695156024C2",
+  "_sourceSha256": "5c2b2880815ce5e431ae5d0cccf55acac97a01a47bbd5f3999d8f1c3b6dce647",
+  "_fileCount": 19
+}

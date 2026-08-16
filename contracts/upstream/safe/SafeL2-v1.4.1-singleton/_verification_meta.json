@@ -1,0 +1,15 @@
+{
+  "ContractName": "SafeL2",
+  "CompilerVersion": "v0.7.6+commit.7338295f",
+  "OptimizationUsed": "0",
+  "Runs": "200",
+  "EVMVersion": "Default",
+  "LicenseType": "GNU LGPLv3",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "",
+  "_fetchedFromChain": 1,
+  "_address": "0x29fcB43b46531BcA003ddC8FCB67FFE91900C762",
+  "_sourceSha256": "4df98753b70bef6b018a2e5891ca92f9a5e6f0d0703036b333816e6c76a07f24",
+  "_fileCount": 17
+}

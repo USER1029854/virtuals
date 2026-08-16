@@ -1,0 +1,31 @@
+{
+  "EndpointV2": {
+    "address": "0x1a44076050125825900e736c501f859c50fE728c",
+    "verified": true,
+    "sourceSha256": "1808c925135afc4d242ca201ab2c8093249e4a41c82715df2f0270c2b49a1e99",
+    "identicalToEthereum": true,
+    "contractName": "EndpointV2"
+  },
+  "SendUln302": {
+    "address": "0x9F8C645f2D0b2159767Bd6E0839DE4BE49e823DE",
+    "verified": true,
+    "sourceSha256": "352231991f4e00... (matches ETH)",
+    "identicalToEthereum": true,
+    "contractName": "SendUln302",
+    "_note": "Initial fetch returned unverified due to transient Etherscan rate-limiting; clean re-fetch confirms VERIFIED and byte-identical source to the Ethereum SendUln302. Saved separately under bsc/SendUln302 for completeness."
+  },
+  "ReceiveUln302": {
+    "address": "0xB217266c3A98C8B2709Ee26836C98cf12f6cCEC1",
+    "verified": true,
+    "sourceSha256": "5c2b2880815ce5e431ae5d0cccf55acac97a01a47bbd5f3999d8f1c3b6dce647",
+    "identicalToEthereum": true,
+    "contractName": "ReceiveUln302"
+  },
+  "Executor": {
+    "address": "0x43c672dc0dd3c9f7a841a2712ec8d4a9c22ddda2",
+    "verified": true,
+    "sourceSha256": "2bf36b3314edbef7a315ef998338b4377876b0fa30723fe5512d1b6b8296f9c2",
+    "identicalToEthereum": true,
+    "contractName": "Executor"
+  }
+}

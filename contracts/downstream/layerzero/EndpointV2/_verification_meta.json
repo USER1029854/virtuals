@@ -1,0 +1,15 @@
+{
+  "ContractName": "EndpointV2",
+  "CompilerVersion": "v0.8.22+commit.4fc1097e",
+  "OptimizationUsed": "1",
+  "Runs": "20000",
+  "EVMVersion": "paris",
+  "LicenseType": "",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "00000000000000000000000000000000000000000000000000000000000075950000000000000000000000009f403140bc0574d7d36ea472b82daa1bbd4ef327",
+  "_fetchedFromChain": 1,
+  "_address": "0x1a44076050125825900e736c501f859c50fE728c",
+  "_sourceSha256": "1808c925135afc4d242ca201ab2c8093249e4a41c82715df2f0270c2b49a1e99",
+  "_fileCount": 27
+}

@@ -1,0 +1,15 @@
+{
+  "ContractName": "SendUln302",
+  "CompilerVersion": "v0.8.22+commit.4fc1097e",
+  "OptimizationUsed": "1",
+  "Runs": "20000",
+  "EVMVersion": "paris",
+  "LicenseType": "",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "0000000000000000000000001a44076050125825900e736c501f859c50fe728c0000000000000000000000000000000000000000000000000000000000030d40000000000000000000000000000000000000000000000000000e35fa931a0000",
+  "_fetchedFromChain": 56,
+  "_address": "0x9F8C645f2D0b2159767Bd6E0839DE4BE49e823DE",
+  "_sourceSha256": "352231991f4e5a481e089d16a5782576e989fe2ad7fe552ded1d291df3555084",
+  "_fileCount": 35
+}

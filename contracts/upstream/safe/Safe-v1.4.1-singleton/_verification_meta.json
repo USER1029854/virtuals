@@ -1,0 +1,15 @@
+{
+  "ContractName": "Safe",
+  "CompilerVersion": "v0.7.6+commit.7338295f",
+  "OptimizationUsed": "0",
+  "Runs": "200",
+  "EVMVersion": "Default",
+  "LicenseType": "GNU LGPLv3",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "",
+  "_fetchedFromChain": 1,
+  "_address": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+  "_sourceSha256": "ddae7008983050248a3a61cf3f7fc4890a4795130988e1fb7e9044830a17b916",
+  "_fileCount": 16
+}

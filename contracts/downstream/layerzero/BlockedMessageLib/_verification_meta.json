@@ -1,0 +1,15 @@
+{
+  "ContractName": "BlockedMessageLib",
+  "CompilerVersion": "v0.8.22+commit.4fc1097e",
+  "OptimizationUsed": "1",
+  "Runs": "20000",
+  "EVMVersion": "paris",
+  "LicenseType": "",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "",
+  "_fetchedFromChain": 1,
+  "_address": "0x1ccBf0db9C192d969de57E25B3fF09A25bb1D862",
+  "_sourceSha256": "3523fec4deed799badfaa574e6077641252fe78a4ecc882641fb6d1ba4935ab7",
+  "_fileCount": 6
+}

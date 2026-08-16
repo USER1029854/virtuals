@@ -1,0 +1,96 @@
+{
+  "LZLabs-DVN-eth": {
+    "address": "0x589dEDbD617e0CBcB916A9223F4d1300c294236b",
+    "chain": 1,
+    "activeSigners": {
+      "active": [
+        "0x03429038953855bEEC609022284894049746C164",
+        "0x9b16cF4574c8E1084a3b38C9D8DA3631bB200190",
+        "0x238fC6E3Ffa0615925C96B23633F446881978Ab5"
+      ],
+      "historyCount": 6
+    },
+    "ADMIN_ROLE": {
+      "holders": [
+        "0x9F403140Bc0574D7d36eA472b82DAa1Bbd4eF327",
+        "0xB8FF877ed78Ba520Ece21B1de7843A8a57cA47Cb",
+        "0x1A97E24AeC61b9850FFd91d801dE332D56B7AC13",
+        "0x5E7D521a50BE4a0913B613DABDD78c3F2ab3d796",
+        "0xA3A6A3719f04E691EeD63efF837E2438E2449bE1",
+        "0xDcBe2Ecd5339c81D78b8D03B699DA9970aeC3B3a",
+        "0x9357f44B7bD9fD54833974d0C445321b9cbaA04e",
+        "0xc55148B71a11E2CE87f60D74ed26a5e7c3099f22",
+        "0x6647C218F0316B8af944d799c00f668cC0022693",
+        "0xF5faA00911F5c4525bCFd7391455920e4a6615F6",
+        "0xD3A227725c3EAe3681eB2817ef6C09200ba46a3f",
+        "0xF77f53C7C2f930B5FAC7E00A99f94AB3639533E7",
+        "0x6c01050D46C98BA23d952C424FE032dC839380F5",
+        "0xD95D7761A585bBc1B59B4B6F441B9eDc2878DAdE",
+        "0xf41300586910A8B481aa08667BD27d3146fBf120",
+        "0xea0aecC0442BB1EE4E1c141F4d52129E0D7abf64",
+        "0x257CD69b0069494240757c66E6Aa341EC578b3e1",
+        "0x2390BbeE104fAAED941a17492B5eBF2bEd206973",
+        "0x29f7338c822A2f2e3cfe44e649E5959C1E5C62E7",
+        "0x67F0DdB1036e65670Be717545b69824E2ff4a6f6",
+        "0xDF37aa46F47F999ebcA1A983749f2Ba46dadA940",
+        "0xCf9250f665D6168b6Ada8Ec163AC41A1168101Cf",
+        "0x67f694FB261b2D36b3635b0d6f60b3C6125B41eD",
+        "0xc1973653d87F58A9497eE9dcB925a66291aa2159"
+      ]
+    },
+    "MESSAGE_LIB_ROLE": {
+      "error": "NOTOK"
+    },
+    "DEFAULT_ADMIN_ROLE": {
+      "error": "NOTOK"
+    }
+  },
+  "Google-VN-eth": {
+    "address": "0xD56e4eAb23cb81f43168F9F45211Eb027b9aC7cc",
+    "chain": 1,
+    "activeSigners": {
+      "error": "NOTOK"
+    },
+    "ADMIN_ROLE": {
+      "error": "NOTOK"
+    },
+    "MESSAGE_LIB_ROLE": {
+      "error": "NOTOK"
+    },
+    "DEFAULT_ADMIN_ROLE": {
+      "holders": []
+    }
+  },
+  "LZLabs-DVN-bsc": {
+    "address": "0xfD6865c841c2d64565562fCc7e05e619A30615f0",
+    "chain": 56,
+    "activeSigners": {
+      "error": "NOTOK"
+    },
+    "ADMIN_ROLE": {
+      "error": "NOTOK"
+    },
+    "MESSAGE_LIB_ROLE": {
+      "error": "NOTOK"
+    },
+    "DEFAULT_ADMIN_ROLE": {
+      "error": "NOTOK"
+    }
+  },
+  "Google-VN-bsc": {
+    "address": "0xD56e4eAb23cb81f43168F9F45211Eb027b9aC7cc",
+    "chain": 56,
+    "activeSigners": {
+      "error": "NOTOK"
+    },
+    "ADMIN_ROLE": {
+      "error": "NOTOK"
+    },
+    "MESSAGE_LIB_ROLE": {
+      "error": "NOTOK"
+    },
+    "DEFAULT_ADMIN_ROLE": {
+      "error": "NOTOK"
+    }
+  }
+}

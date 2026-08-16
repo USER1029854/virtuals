@@ -1,0 +1,77 @@
+{
+  "ethereum": {
+    "ownershipTransfers": [
+      {
+        "block": 23679919,
+        "from": "0x0000000000000000000000000000000000000000",
+        "to": "0x7a37945bf6c4a3a9454c4c808080ba6063304590"
+      },
+      {
+        "block": 23789421,
+        "from": "0x7a37945bf6c4a3a9454c4c808080ba6063304590",
+        "to": "0x1b24eea1585375ab78efa5baaf4111b83bdcae2c"
+      }
+    ],
+    "minterUpdates": [
+      {
+        "block": 23847050,
+        "account": "0x7a37945bf6c4a3a9454c4c808080ba6063304590",
+        "value": false
+      }
+    ],
+    "OFTReceived_count": 737,
+    "OFTReceived_totalLD": "22185174",
+    "OFTSent_count": 138,
+    "OFTSent_totalLD": "4154076",
+    "OFTReceived_sample": [
+      {
+        "block": 25701257,
+        "srcEid": 1.4500623427549402e+48,
+        "to": "0x",
+        "amt": "0.000000000000030102"
+      },
+      {
+        "block": 25709704,
+        "srcEid": 7.581071667504328e+47,
+        "to": "0x",
+        "amt": "0.000000000000030102"
+      },
+      {
+        "block": 25736916,
+        "srcEid": 7.581071667504328e+47,
+        "to": "0x",
+        "amt": "0.000000000000030102"
+      }
+    ],
+    "OFTSent_sample": [
+      {
+        "block": 25757507,
+        "dstEid": 7.581071667504328e+47,
+        "from": "0x",
+        "sent": "0.000000000000030102"
+      },
+      {
+        "block": 25758320,
+        "dstEid": 7.581071667504328e+47,
+        "from": "0x",
+        "sent": "0.000000000000030102"
+      },
+      {
+        "block": 25765880,
+        "dstEid": 7.572079514001435e+47,
+        "from": "0x",
+        "sent": "0.000000000000030102"
+      }
+    ]
+  },
+  "bsc": {
+    "ownershipTransfers": [],
+    "minterUpdates": [],
+    "OFTReceived_count": "ERR",
+    "OFTReceived_totalLD": null,
+    "OFTSent_count": "ERR",
+    "OFTSent_totalLD": null,
+    "OFTReceived_sample": [],
+    "OFTSent_sample": []
+  }
+}

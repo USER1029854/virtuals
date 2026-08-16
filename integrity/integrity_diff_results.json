@@ -1,0 +1,112 @@
+{
+  "openzeppelin": {
+    "tag": "v5.4.0",
+    "files": {
+      "access/Ownable.sol": {
+        "status": "IDENTICAL",
+        "localSha": "38578bd71c0a9098",
+        "upstreamSha": "38578bd71c0a9098"
+      },
+      "token/ERC20/ERC20.sol": {
+        "status": "IDENTICAL",
+        "localSha": "9f906af4cba6e7e0",
+        "upstreamSha": "9f906af4cba6e7e0"
+      },
+      "token/ERC20/IERC20.sol": {
+        "status": "IDENTICAL",
+        "localSha": "01b6f5c4fa45fd38",
+        "upstreamSha": "01b6f5c4fa45fd38"
+      },
+      "token/ERC20/extensions/IERC20Metadata.sol": {
+        "status": "IDENTICAL",
+        "localSha": "0b7132f17d14d1d8",
+        "upstreamSha": "0b7132f17d14d1d8"
+      },
+      "token/ERC20/utils/SafeERC20.sol": {
+        "status": "IDENTICAL",
+        "localSha": "ac1fd9fa99b194a8",
+        "upstreamSha": "ac1fd9fa99b194a8"
+      },
+      "utils/Context.sol": {
+        "status": "IDENTICAL",
+        "localSha": "847fda5460fee70f",
+        "upstreamSha": "847fda5460fee70f"
+      },
+      "utils/introspection/IERC165.sol": {
+        "status": "IDENTICAL",
+        "localSha": "9055c2994b37dea1",
+        "upstreamSha": "9055c2994b37dea1"
+      },
+      "interfaces/IERC20.sol": {
+        "status": "IDENTICAL",
+        "localSha": "0158e2d3e0e28bed",
+        "upstreamSha": "0158e2d3e0e28bed"
+      },
+      "interfaces/IERC165.sol": {
+        "status": "IDENTICAL",
+        "localSha": "dfb3f56fa928a7c6",
+        "upstreamSha": "dfb3f56fa928a7c6"
+      },
+      "interfaces/IERC1363.sol": {
+        "status": "IDENTICAL",
+        "localSha": "9c3a75a925a6dac9",
+        "upstreamSha": "9c3a75a925a6dac9"
+      },
+      "interfaces/draft-IERC6093.sol": {
+        "status": "IDENTICAL",
+        "localSha": "df936240c9a5d342",
+        "upstreamSha": "df936240c9a5d342"
+      }
+    }
+  },
+  "layerzero_devtools": {
+    "ref": "main",
+    "files": {
+      "packages/oapp-evm/contracts/oapp/OApp.sol": {
+        "status": "IDENTICAL",
+        "localSha": "92b191c937374b6e",
+        "upstreamSha": "92b191c937374b6e"
+      },
+      "packages/oapp-evm/contracts/oapp/OAppCore.sol": {
+        "status": "IDENTICAL",
+        "localSha": "b0a3e30618f5d4c7",
+        "upstreamSha": "b0a3e30618f5d4c7"
+      },
+      "packages/oapp-evm/contracts/oapp/OAppSender.sol": {
+        "status": "IDENTICAL",
+        "localSha": "276f5d551ae7e478",
+        "upstreamSha": "276f5d551ae7e478"
+      },
+      "packages/oapp-evm/contracts/oapp/OAppReceiver.sol": {
+        "status": "IDENTICAL",
+        "localSha": "8d1dd4a6a74c3d97",
+        "upstreamSha": "8d1dd4a6a74c3d97"
+      },
+      "packages/oapp-evm/contracts/oapp/libs/OAppOptionsType3.sol": {
+        "status": "IDENTICAL",
+        "localSha": "7414ab6a173705ac",
+        "upstreamSha": "7414ab6a173705ac"
+      },
+      "packages/oft-evm/contracts/OFT.sol": {
+        "status": "IDENTICAL",
+        "localSha": "6f7e6b7d514cd2be",
+        "upstreamSha": "6f7e6b7d514cd2be"
+      },
+      "packages/oft-evm/contracts/OFTCore.sol": {
+        "status": "IDENTICAL",
+        "localSha": "5279e6c361b133d0",
+        "upstreamSha": "5279e6c361b133d0"
+      },
+      "packages/oft-evm/contracts/libs/OFTMsgCodec.sol": {
+        "status": "IDENTICAL",
+        "localSha": "3e6dfff6595f8af1",
+        "upstreamSha": "3e6dfff6595f8af1"
+      },
+      "packages/oft-evm/contracts/libs/OFTComposeMsgCodec.sol": {
+        "status": "IDENTICAL",
+        "localSha": "c1fe5b84aa7fdc9b",
+        "upstreamSha": "c1fe5b84aa7fdc9b"
+      }
+    }
+  }
+}
